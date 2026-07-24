@@ -10,6 +10,7 @@ import {
   Plus,
   Trash2,
   Eye,
+  Pencil,
   ChevronLeft,
   ChevronRight,
   Phone,
@@ -226,6 +227,13 @@ export const CustomersPage: React.FC = () => {
                       >
                         <Eye className="w-4 h-4" />
                       </button>
+                      <button
+  onClick={() => navigate(`/customers/${c.id}/edit`)}
+  className="p-1.5 text-blue-600 hover:bg-blue-100 rounded transition inline-flex items-center gap-1 text-xs font-semibold"
+  title="Edit Customer"
+>
+  <Pencil className="w-4 h-4" />
+</button>
                       {hasRole('Admin') && (
                         <button
                           onClick={() => setDeleteTarget(c)}
