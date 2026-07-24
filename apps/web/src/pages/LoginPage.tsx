@@ -52,7 +52,7 @@ export const LoginPage: React.FC = () => {
           <div className="w-12 h-12 rounded bg-ledger mx-auto flex items-center justify-center font-mono font-bold text-white text-2xl mb-3 shadow-sm">
             EP
           </div>
-          <h1 className="font-display font-extrabold text-2xl text-ink">PAPER TRAIL ERP</h1>
+          <h1 className="font-display font-extrabold text-2xl text-ink">Welcome</h1>
           <p className="text-slate text-xs font-mono mt-1">Wholesale & Distribution Operations Portal</p>
         </div>
 
